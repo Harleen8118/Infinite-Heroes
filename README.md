@@ -129,7 +129,7 @@ Preserve your adventure:
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/Harleen8118/Infinite-Heroes.git
    cd infinite-heroes
    ```
 
